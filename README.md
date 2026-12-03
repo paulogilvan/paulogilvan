@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Olá, meu nome é Paulo Gilvan, sou um desenvolvedor front-end apaixonado por tecnologia!
+Olá, meu nome é Paulo Gilvan, sou um desenvolvedor full-stack apaixonado por tecnologia!
 
 Este é o espaço onde passo a maior parte do meu tempo a imaginação e a criatividade se transformam em código.
 
